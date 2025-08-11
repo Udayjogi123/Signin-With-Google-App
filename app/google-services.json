@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824766100403",
+    "project_id": "signin-with-app-56a94",
+    "storage_bucket": "signin-with-app-56a94.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824766100403:android:5ce7c522325326ef7bd1c6",
+        "android_client_info": {
+          "package_name": "com.example.signinwithgoogleapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCybZDmKWrUu8jl0jZWSdoGSA9bgwBw-rI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
